@@ -4,8 +4,8 @@ Checks to see if the specified file is a valid Dexterity dictionary from its hea
 
 # Usage
 
-* With path flag: `Test-DexDictionaryHeader -Path "C:\Path\To\Dictionary.dic"`
-* With no flag: `Test-DexDictionaryHeader "C:\Path\To\Dictionary.dic"`
+* With path flag: `Test-DexDictionaryHeader -Path "C:\Path\To\DictionaryOrChunk.dic"`
+* With no flag: `Test-DexDictionaryHeader "C:\Path\To\DictionaryOrChunk.dic"`
 
 # Pipeline Inputs
 
@@ -17,4 +17,4 @@ Checks to see if the specified file is a valid Dexterity dictionary from its hea
 
 # Parameters
 
-* `-Path` - (required) Path to the dictionary file.
+* `-Path [path to file]` - (required) Path to the dictionary file.
