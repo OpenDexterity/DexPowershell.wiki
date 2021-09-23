@@ -1,5 +1,5 @@
 # Table of Contents
 
 ## Commands / Cmdlets
-* Test-DexDictionaryHeader
+* [Test-DexDictionaryHeader](https://github.com/OpenDexterity/DexPowershell/wiki/Command:-Test-DexDictionaryHeader)
 * Get-DexDictionaryBlockTable
